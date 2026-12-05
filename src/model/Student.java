@@ -71,7 +71,7 @@ public class Student extends Person {
     @Override
     public void showDashboard() {
         // Dashboard logic is handled in the UI layer
-        System.out.println("Student Dashboard - " + getName());
+        System.out.println("Board - " + getName());
     }
 
     // ============ Getters and Setters ============
