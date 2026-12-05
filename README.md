@@ -55,9 +55,9 @@ Use these sample credentials in the Java desktop application:
 | --- | --- | --- |
 | Admin | `admin` | `admin123` |
 | Student | `CS 2405006` | `123456@#` |
-| Teacher | `T001` | `teacher123` |
+| Teacher | `SSH` | `654321@#` |
 
-> These are demo credentials for the sample project. The student and teacher accounts are loaded from the sample data on first run.
+> Any teacher short code works with the teacher demo password. The student account is loaded from the sample data on first run.
 
 ## Run locally
 
