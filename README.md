@@ -54,7 +54,7 @@ Use these sample credentials in the Java desktop application:
 | Role | User ID | Password |
 | --- | --- | --- |
 | Admin | `admin` | `admin123` |
-| Student | `2023001` | `student123` |
+| Student | `CS 2405006` | `123456@#` |
 | Teacher | `T001` | `teacher123` |
 
 > These are demo credentials for the sample project. The student and teacher accounts are loaded from the sample data on first run.
